@@ -1,0 +1,10 @@
+#include <stdio.h>
+#include <windows.h>
+
+int main() {
+    while (1) {
+        printf("HAHAHAHAHAHAHAHA!\n");
+        Sleep(500); // Sleep for 500 milliseconds
+    }
+    return 0;
+}
